@@ -56,7 +56,7 @@ Set the device hostname by editing `/etc/hostname`
 
     sudo nano /etc/hostname
 
-This should be a single line with the device name. Spaces are not allowed. You will not want to use `.` because it gets treated as a domain tld.
+This should be a single line with the device name. Spaces are not allowed. You will not want to use `.` because anything after the period gets treated as a domain tld.
 
     my-dcc-master
 
