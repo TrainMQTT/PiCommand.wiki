@@ -80,6 +80,8 @@ By default your raspberry pi is accessible through mDNS while it is attached to 
 
 **NOTE: ** On windows you may need to install bonjour to use mDNS. Easiest way is to install Bonjour Print Services from Apple. <https://support.apple.com/kb/DL999?viewlocale=en_US&locale=en_US>
 
-## Install Nodejs
+## Install Node.js
 
     sudo apt-get install nodejs npm
+
+    sudo npm mqtt
