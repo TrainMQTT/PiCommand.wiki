@@ -56,9 +56,9 @@ Set the device hostname by editing `/etc/hostname`
 
     sudo nano /etc/hostname
 
-This should be a single line with the device name. Spaces are not allowed.
+This should be a single line with the device name. Spaces are not allowed. You will not want to use <.> because it gets treated as a domain tld.
 
-    my-dcc.master
+    my-dcc-master
 
 You will save by pressing `CTRL` or `COMMAND` and `S` at the same time.
 
@@ -70,13 +70,13 @@ You will then need to edit your `/etc/hosts` file to update the local ip mapping
 
 Add a new line of
 
-    127.0.0.1 my-dcc.master
+    127.0.0.1 my-dcc-master
 
 Save this file as well.
 
-## <DEVICE>.local
+## ~.local Access
 
-By default your raspberry pi is accessible through mDNS while it is attached to your network. If your device name was `my-dcc.master` you would be able to access the device via SSH or other methods with the address of `my-dcc.master.local`.
+By default your raspberry pi is accessible through mDNS while it is attached to your network. If your device name was `my-dcc-mastermaster` you would be able to access the device via SSH or other methods with the address of `my-dcc-master.local`.
 
 **NOTE: ** On windows you may need to install bonjour to use mDNS. Easiest way is to install Bonjour Print Services from Apple. <https://support.apple.com/kb/DL999?viewlocale=en_US&locale=en_US>
 
