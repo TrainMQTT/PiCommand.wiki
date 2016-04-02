@@ -1,5 +1,3 @@
-# Raspberry Pi Configuration
-
 ## What you need
 
 * Raspberry Pi (B/2/3)
