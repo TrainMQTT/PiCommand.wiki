@@ -88,3 +88,39 @@ Use npm to install the node.js mqtt library and then create a symbolic link to r
 
     sudo npm install mqtt -g
     sudo ln -s /usr/bin/nodejs /usr/bin/node
+
+## Install Node-RED
+
+Install Node-RED to setup flows for your MQTT Pi.
+
+    sudo apt-get install nodered
+
+### Autostart
+
+Enable node-red to auto start on pi.
+
+    sudo systemctl enable nodered.service
+
+### Configure
+
+Edit the `settings.js` file for node-red
+
+    cd
+    sudo nano .node-red/settings.js
+
+Change the following line:
+
+    // By default, the Node-RED UI is available at http://localhost:1880/
+    // The following property can be used to specifiy a different root path.
+    // If set to false, this is disabled.
+    // httpAdminRoot: '/admin',
+
+To:
+
+    // By default, the Node-RED UI is available at http://localhost:1880/
+    // The following property can be used to specifiy a different root path.
+    // If set to false, this is disabled.
+    httpAdminRoot: '/admin',
+
+
+
