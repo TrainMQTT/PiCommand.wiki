@@ -1,0 +1,79 @@
+# Raspberry Pi Configuration
+
+## What you need
+
+* Raspberry Pi (B/2/3)
+* SD Card
+* SD Card Writer
+* HDMI Display Device
+* USB Keyboard
+
+## Rasbian Install
+
+Download latest Raspbian Distro: <https://www.raspberrypi.org/downloads/raspbian/>
+
+I used the JESSIE LITE version
+
+Refer to Raspberry Pi's installation guide.
+
+## Start your Raspberry Pi and Log in
+
+Connect your raspberry pi to a HDMI enabled monitor or tv. 
+Connect the USB keyboard to your pi.
+Insert your flashed SD card with Raspbian.
+Power on the Raspberry Pi
+
+The Raspberry Pi should boot up and prompt you for a login.
+
+The default login is:
+
+    username: pi
+    password: raspberry
+
+## Install Mosquitto
+
+Update the aptitude sources with the command below:
+
+`sudo apt-get update`
+
+Install Mosquitto with the following command:
+
+`sudo apt-get install mosquitto`
+
+## Set the device name (hostname)
+
+You will want to set a unique hostname to make the device discoverable on your network.
+
+### Through interface
+
+Enter the raspberry pi configuration by using the following command:
+
+`sudo raspi-config`
+
+### Manual
+
+Set the device hostname by editing `/etc/hostname`
+
+    sudo nano /etc/hostname
+
+This should be a single line with the device name. Spaces are not allowed.
+
+    my-dcc.master
+
+You will save by pressing `CTRL` or `COMMAND` and `S` at the same time.
+
+Hit `ENTER` to confirm your save.
+
+You will then need to edit your `/etc/hosts` file to update the local ip mapping to your new hostname.
+
+    sudo nano /etc/hosts
+
+Add a new line of
+
+    127.0.0.1 my-dcc.master
+
+Save this file as well.
+
+## <DEVICE>.local
+
+By default your raspberry pi is accessible through mDNS while it is attached to your network. If your device name was `my-dcc.master` you would be able to access the device via SSH or other methods with the address of `my-dcc.master.local`.
