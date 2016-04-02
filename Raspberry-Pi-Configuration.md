@@ -84,4 +84,9 @@ By default your raspberry pi is accessible through mDNS while it is attached to 
 
     sudo apt-get install nodejs npm
 
-    sudo npm mqtt
+## Install Node.js MQTT library
+
+Use npm to install the node.js mqtt library and then create a symbolic link to run nodejs as node (an oddity of Debian) from the command line.
+
+    sudo npm install mqtt -g
+    sudo ln -s /usr/bin/nodejs /usr/bin/node
