@@ -34,9 +34,15 @@ Update the aptitude sources with the command below:
 
 `sudo apt-get update`
 
-Install Mosquitto with the following command:
+## Expand the file system
 
-`sudo apt-get install mosquitto`
+To have space for new programs, you will want to expand the file system.
+
+Enter the raspberry pi configuration by using the following command:
+
+`sudo raspi-config`
+
+Here you have a quick and easy way to expand the filesystem.
 
 ## Set the device name (hostname)
 
@@ -77,6 +83,9 @@ Save this file as well.
 By default your raspberry pi is accessible through mDNS while it is attached to your network. If your device name was `my-dcc-mastermaster` you would be able to access the device via SSH or other methods with the address of `my-dcc-master.local`.
 
 **NOTE: ** On windows you may need to install bonjour to use mDNS. Easiest way is to install Bonjour Print Services from Apple. <https://support.apple.com/kb/DL999?viewlocale=en_US&locale=en_US>
+Install Mosquitto with the following command:
+
+`sudo apt-get install mosquitto`
 
 ## Install Node.js
 
