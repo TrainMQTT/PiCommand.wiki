@@ -134,6 +134,17 @@ To:
     // If set to false, this is disabled.
     httpAdminRoot: '/admin',
 
+And 
+
+    // By default, all user data is stored in the Node-RED install directory. To
+    // use a different location, the following property can be used
+    //userDir: '/home/no1/.node-red/',
+
+To
+
+    // By default, all user data is stored in the Node-RED install directory. To
+    // use a different location, the following property can be used
+    userDir: '/home/pi/.node-red/node_modules',
 
 ## Intall Git Client
 
