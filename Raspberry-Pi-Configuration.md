@@ -138,3 +138,7 @@ To:
 ## Intall Git Client
 
     sudo apt-get install git
+
+## Install CouchDB
+
+    npm install node-red-contrib-couchdb
