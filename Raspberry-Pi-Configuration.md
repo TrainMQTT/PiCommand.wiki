@@ -135,4 +135,6 @@ To:
     httpAdminRoot: '/admin',
 
 
+## Intall Git Client
 
+    sudo apt-get install git
