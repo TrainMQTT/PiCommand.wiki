@@ -141,4 +141,8 @@ To:
 
 ## Install CouchDB
 
+    sudo apt-get install couchdb
+
+## Install NodeRED Couchdb Nodes
+
     npm install node-red-contrib-couchdb
