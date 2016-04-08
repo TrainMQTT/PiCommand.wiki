@@ -90,7 +90,7 @@ Install Mosquitto with the following command:
 
 `sudo apt-get install mosquitto`
 
-## Install Node.js
+## Install Node.js and NPM
 
     sudo apt-get install nodejs npm
 
