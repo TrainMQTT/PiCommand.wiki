@@ -125,7 +125,7 @@ Change the following line:
     // By default, the Node-RED UI is available at http://localhost:1880/
     // The following property can be used to specifiy a different root path.
     // If set to false, this is disabled.
-    // httpAdminRoot: '/admin',
+    // httpAdminRoot: '/red',
 
 To:
 
