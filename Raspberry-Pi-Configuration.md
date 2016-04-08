@@ -28,7 +28,7 @@ The default login is:
     username: pi
     password: raspberry
 
-## Install Mosquitto
+## Update Aptitude to the latest packages.
 
 Update the aptitude sources with the command below:
 
@@ -83,6 +83,9 @@ Save this file as well.
 By default your raspberry pi is accessible through mDNS while it is attached to your network. If your device name was `my-dcc-mastermaster` you would be able to access the device via SSH or other methods with the address of `my-dcc-master.local`.
 
 **NOTE: ** On windows you may need to install bonjour to use mDNS. Easiest way is to install Bonjour Print Services from Apple. <https://support.apple.com/kb/DL999?viewlocale=en_US&locale=en_US>
+
+## Install Mosquitto
+
 Install Mosquitto with the following command:
 
 `sudo apt-get install mosquitto`
