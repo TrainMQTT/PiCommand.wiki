@@ -154,6 +154,19 @@ To
 
     sudo apt-get install couchdb
 
+Go to http://[hostname]:5893/_utils and set an admin password
+
+Create a database of "engines"
+
+Edit `/etc/couchdb/local.ini` by adding a line to the `[httpd]` aread
+
+   enable_cors = true
+
+Create a config section for `[cors]` to enable connections from all sources.
+
+   [cors]
+   origins = *
+
 ## Install NodeRED Couchdb Nodes
 
     npm install node-red-contrib-couchdb
