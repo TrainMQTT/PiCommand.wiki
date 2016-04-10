@@ -144,7 +144,15 @@ To
     // use a different location, the following property can be used
     nodeDir: '/home/pi/node_modules',
 
-## Intall Git Client
+Uncomment the following CORS lines
+
+    //httpNodeCors: {
+    //    origin: "*",
+    //    methods: "GET,PUT,POST,DELETE"
+    //},
+
+
+## Install Git Client
 
     sudo apt-get install git
 
