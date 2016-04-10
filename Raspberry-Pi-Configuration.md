@@ -136,15 +136,13 @@ To:
 
 And 
 
-    // By default, all user data is stored in the Node-RED install directory. To
-    // use a different location, the following property can be used
-    //userDir: '/home/no1/.node-red/',
+    //nodeDir: '/home/no1/.node-red/nodes',
 
 To
 
     // By default, all user data is stored in the Node-RED install directory. To
     // use a different location, the following property can be used
-    userDir: '/home/pi/.node-red/node_modules',
+    nodeDir: '/home/pi/node_modules',
 
 ## Intall Git Client
 
