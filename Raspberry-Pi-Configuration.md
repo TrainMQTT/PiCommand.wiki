@@ -160,12 +160,12 @@ Create a database of "engines"
 
 Edit `/etc/couchdb/local.ini` by adding a line to the `[httpd]` aread
 
-   enable_cors = true
+    enable_cors = true
 
 Create a config section for `[cors]` to enable connections from all sources.
 
-   [cors]
-   origins = *
+    [cors]
+    origins = *
 
 ## Install NodeRED Couchdb Nodes
 
